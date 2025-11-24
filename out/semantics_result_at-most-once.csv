@@ -1,0 +1,10 @@
+section,index,type,text
+BOOK,1,success,Booking ID: 1
+BOOK,2,success,Booking ID: 1
+BOOK,3,success,Booking ID: 1
+EXTEND,1,success,Extended Booking ID: 1 by 30 minutes
+EXTEND,2,success,Extended Booking ID: 1 by 30 minutes
+EXTEND,3,success,Extended Booking ID: 1 by 30 minutes
+CANCEL,1,success,Canceled Booking ID: 1
+CANCEL,2,success,Canceled Booking ID: 1
+CANCEL,3,success,Canceled Booking ID: 1

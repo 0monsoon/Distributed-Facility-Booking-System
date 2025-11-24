@@ -1,0 +1,34 @@
+Server initialized:
+  Port: 8888
+  Semantics: AT_LEAST_ONCE
+  Timeout: 30000ms
+  Drop Probability: 0.0%
+Server started on port 8888
+Waiting for client requests...
+Received request: Client=2001, RequestId=10937198, OpCode=0x11, From=/127.0.0.1:55938
+Response sent to /127.0.0.1:55938 (size: 29 bytes)
+Duplicate request detected (at-least-once): Client=2001, RequestId=10937198 - Reprocessing
+Received request: Client=2001, RequestId=10937198, OpCode=0x11, From=/127.0.0.1:55938
+Response sent to /127.0.0.1:55938 (size: 67 bytes)
+Duplicate request detected (at-least-once): Client=2001, RequestId=10937198 - Reprocessing
+Received request: Client=2001, RequestId=10937198, OpCode=0x11, From=/127.0.0.1:55938
+Response sent to /127.0.0.1:55938 (size: 67 bytes)
+Received request: Client=2001, RequestId=264308238, OpCode=0x13, From=/127.0.0.1:55938
+Response sent to /127.0.0.1:55938 (size: 52 bytes)
+Duplicate request detected (at-least-once): Client=2001, RequestId=264308238 - Reprocessing
+Received request: Client=2001, RequestId=264308238, OpCode=0x13, From=/127.0.0.1:55938
+Response sent to /127.0.0.1:55938 (size: 52 bytes)
+Duplicate request detected (at-least-once): Client=2001, RequestId=264308238 - Reprocessing
+Received request: Client=2001, RequestId=264308238, OpCode=0x13, From=/127.0.0.1:55938
+Response sent to /127.0.0.1:55938 (size: 52 bytes)
+Received request: Client=2001, RequestId=1460023707, OpCode=0x12, From=/127.0.0.1:55938
+Response sent to /127.0.0.1:55938 (size: 38 bytes)
+Duplicate request detected (at-least-once): Client=2001, RequestId=1460023707 - Reprocessing
+Received request: Client=2001, RequestId=1460023707, OpCode=0x12, From=/127.0.0.1:55938
+Response sent to /127.0.0.1:55938 (size: 36 bytes)
+Duplicate request detected (at-least-once): Client=2001, RequestId=1460023707 - Reprocessing
+Received request: Client=2001, RequestId=1460023707, OpCode=0x12, From=/127.0.0.1:55938
+Response sent to /127.0.0.1:55938 (size: 36 bytes)
+
+Shutting down server...
+Server stopped

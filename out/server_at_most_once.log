@@ -1,0 +1,28 @@
+Server initialized:
+  Port: 8888
+  Semantics: AT_MOST_ONCE
+  Timeout: 30000ms
+  Drop Probability: 0.0%
+Server started on port 8888
+Waiting for client requests...
+Received request: Client=2001, RequestId=1921111490, OpCode=0x11, From=/127.0.0.1:63608
+Response sent to /127.0.0.1:63608 (size: 29 bytes)
+Duplicate request detected (at-most-once): Client=2001, RequestId=1921111490 - Returning cached response
+Response sent to /127.0.0.1:63608 (size: 29 bytes)
+Duplicate request detected (at-most-once): Client=2001, RequestId=1921111490 - Returning cached response
+Response sent to /127.0.0.1:63608 (size: 29 bytes)
+Received request: Client=2001, RequestId=126429735, OpCode=0x13, From=/127.0.0.1:63608
+Response sent to /127.0.0.1:63608 (size: 52 bytes)
+Duplicate request detected (at-most-once): Client=2001, RequestId=126429735 - Returning cached response
+Response sent to /127.0.0.1:63608 (size: 52 bytes)
+Duplicate request detected (at-most-once): Client=2001, RequestId=126429735 - Returning cached response
+Response sent to /127.0.0.1:63608 (size: 52 bytes)
+Received request: Client=2001, RequestId=1128243023, OpCode=0x12, From=/127.0.0.1:63608
+Response sent to /127.0.0.1:63608 (size: 38 bytes)
+Duplicate request detected (at-most-once): Client=2001, RequestId=1128243023 - Returning cached response
+Response sent to /127.0.0.1:63608 (size: 38 bytes)
+Duplicate request detected (at-most-once): Client=2001, RequestId=1128243023 - Returning cached response
+Response sent to /127.0.0.1:63608 (size: 38 bytes)
+
+Shutting down server...
+Server stopped
